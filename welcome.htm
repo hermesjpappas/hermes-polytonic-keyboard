@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ἑρμῆς Polytonic · Typing guide</title>
+<style>body{font:17px/1.5 system-ui,sans-serif;max-width:48rem;margin:2rem auto;padding:0 1rem;color:#20303b}h1,h2{color:#174a58}h1{font:2.5rem Georgia,serif}h2{font-size:1.28rem;margin-top:1.7rem}table{border-collapse:collapse;width:100%}td,th{padding:.35rem .65rem;text-align:left;border-bottom:1px solid #d5dddd}kbd,code,pre{font:1em Consolas,monospace}td:last-child{font-family:Georgia,serif;font-size:1.25em}pre{overflow:auto}footer{margin-top:2rem;border-top:1px solid #aaa}</style>
+<h1 lang="el">Ἑρμῆς Polytonic</h1>
+<p>Type the letter, then its marks. Try <kbd>E&lt;rmh~w</kbd> for <b lang="grc">Ἑρμῆς</b>. Each mark updates the letter at the cursor. In <kbd>a'e</kbd>, the result is <b>άε</b>.</p>
+<h2>Physical keyboard</h2>
+<p>Use Modern Greek alphabet positions. The key names below refer to US QWERTY positions. Use ordinary Shift for capitals and shifted symbols. A Corne layer that sends the corresponding key and modifier uses the same rules.</p>
+<pre>Q W E R T Y U I O P     ; ς ε ρ τ υ θ ι ο π
+A S D F G H J K L       α σ δ φ γ η ξ κ λ
+Z X C V B N M           ζ χ ψ ω β ν μ</pre>
+<table><thead><tr><th>Mark</th><th>Postfix key</th><th>Type</th><th>Result</th></tr></thead><tbody>
+<tr><td>Acute</td><td>'</td><td><kbd>a'</kbd></td><td>ά</td></tr>
+<tr><td>Grave</td><td>&#96;</td><td><kbd>a&#96;</kbd></td><td>ὰ</td></tr>
+<tr><td>Circumflex</td><td>~ or ^</td><td><kbd>h^</kbd></td><td>ῆ</td></tr>
+<tr><td>Smooth breathing</td><td>&gt;</td><td><kbd>a&gt;</kbd></td><td>ἀ</td></tr>
+<tr><td>Rough breathing</td><td>&lt;</td><td><kbd>R&lt;</kbd></td><td>Ῥ</td></tr>
+<tr><td>Iota subscript</td><td>+</td><td><kbd>v+</kbd></td><td>ῳ</td></tr>
+<tr><td>Diaeresis</td><td>:</td><td><kbd>i:</kbd></td><td>ϊ</td></tr>
+<tr><td>Macron</td><td>/</td><td><kbd>a/</kbd></td><td>ᾱ</td></tr>
+<tr><td>Breve</td><td>?</td><td><kbd>i?</kbd></td><td>ῐ</td></tr>
+<tr><td>Tonos</td><td>;</td><td><kbd>a;</kbd></td><td>ά</td></tr></tbody></table>
+<h2>Combine, replace and remove</h2>
+<p><kbd>v&lt;~+</kbd> and <kbd>v+~&lt;</kbd> both give <b>ᾧ</b>. Type a different accent or breathing to replace the current one. Repeat an active mark to remove just that mark. For example, <kbd>v+~&lt;&lt;</kbd> leaves <b>ῷ</b>. Acute and tonos share one mark, as do the two circumflex keys.</p>
+<p>Breathings attach to vowels and rho in either case. Circumflex attaches to α η ι υ ω, iota subscript to α η ω, diaeresis to ι υ, and length to α ι υ. A breathing replaces diaeresis and vice versa. Macron and breve replace one another. Breve and circumflex also replace one another. Other eligible marks survive the edit.</p>
+<h2>Punctuation</h2>
+<p>Type backslash before a shortcut for its literal symbol. <kbd>a\;</kbd> gives <b>α;</b>, and <kbd>a\'</kbd> gives <b>α'</b>. Two backslashes give one literal backslash. Backspace cancels a pending backslash. An ineligible shortcut prints its punctuation immediately. <kbd>'a</kbd> gives <b>'α</b>. The Q position always inserts <b>;</b>, the NFC form of the Greek question mark.</p>
+<h2>Unicode output</h2>
+<p>Each edit emits NFC. Acute and tonos on alpha both produce ά (U+03AC). Where Unicode has no single precomposed character, the keyboard preserves the remaining combining marks. Capital rho with smooth breathing is one such example. Font support affects how stacked scholarly marks look.</p>
+<h2>Install and try it</h2>
+<p><b>Windows.</b> Open the KMP in Keyman, install it, and select Ἑρμῆς Polytonic from the keyboard menu. Keep the existing <code>engine.compatibility.serialize_input = 0</code> setting that worked for ChatGPT. Try <kbd>E&lt;rmh~w</kbd> in a text editor, then in a ChatGPT draft.</p>
+<p><b>macOS.</b> Open the KMP with Keyman for macOS. Select the Keyman input source and this keyboard. Test <kbd>v+~&lt;</kbd> in TextEdit.</p>
+<p><b>Android.</b> Import the KMP through Keyman’s “Install keyboard or dictionary” option. Select Ἑρμῆς Polytonic. Tap ω, then the iota-subscript, circumflex and rough-breathing keys for <b>ᾧ</b>. The phone and tablet layouts each have two rows of dedicated marks. For the physical Corne, enable Keyman as the system input method and try the same sequence using <kbd>v+~&lt;</kbd>.</p>
+<footer><p>Ἑρμῆς Polytonic · 1.0.0</p></footer></html>

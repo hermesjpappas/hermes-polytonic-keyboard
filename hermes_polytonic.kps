@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System><KeymanDeveloperVersion>18.0</KeymanDeveloperVersion><FileVersion>7.0</FileVersion></System>
+  <Options><FollowKeyboardVersion/><WelcomeFile>welcome.htm</WelcomeFile></Options>
+  <Info><Name>Ἑρμῆς Polytonic</Name><Description>Letter-first Greek for physical and touch keyboards.</Description></Info>
+  <Files>
+    <File><Name>hermes_polytonic.kmx</Name></File>
+    <File><Name>hermes_polytonic.js</Name></File>
+    <File><Name>welcome.htm</Name></File>
+  </Files>
+  <Keyboards><Keyboard><ID>hermes_polytonic</ID>
+    <Languages><Language ID="el">Greek</Language><Language ID="grc">Ancient Greek</Language></Languages>
+  </Keyboard></Keyboards>
+</Package>
